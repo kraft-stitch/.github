@@ -128,4 +128,15 @@ Have an idea or feature request? Open an issue in the relevant community reposit
 
 ---
 
-\<p align="center">   \<strong>🚀 Your business idea deserves more than starting from scratch.\</strong>   \<br/>   \<strong>Build it with Kraft.Stitch.\</strong> \</p>
+## ⭐ Support the Project
+
+If you find KSPack useful, consider giving the project a ⭐ on GitHub.
+
+Your feedback, suggestions, and contributions help improve KSPack.
+
+**Made with ❤️ by @kraft.stitch**
+
+---
+
+**🚀 Your business idea deserves more than starting from scratch.**
+**Build with @kraft.stitch**
