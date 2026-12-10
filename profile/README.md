@@ -139,4 +139,5 @@ Your feedback, suggestions, and contributions help improve KSPack.
 ---
 
 **🚀 Your business idea deserves more than starting from scratch.**
+
 **Build with @kraft.stitch**
